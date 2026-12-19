@@ -10,7 +10,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.util.concurrent.TimeUnit
 
-const val MODEL = "gemini-4-hydrogen"
+const val MODEL = "gemini-3.8-flash"
 
 class Agent(private val apiKey: () -> String, private val tools: Tools) {
     private val client = OkHttpClient.Builder().readTimeout(60, TimeUnit.SECONDS).build()
